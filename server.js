@@ -6,6 +6,7 @@
 */
 import express from "express";
 import paintingRoutes from "./routes/paintings.js";
+import artistRoutes from "./routes/artists.js";
 
 const app = express();
 
@@ -14,6 +15,7 @@ const PORT = process.env.PORT || 8080;
 
 // every API route starts with /api
 app.use("/api", paintingRoutes);
+app.use("/api", artistRoutes);
 
 app.listen(PORT, () => {
    console.log(`Server running at http://localhost:${PORT}`);
