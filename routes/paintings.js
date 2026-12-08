@@ -38,4 +38,19 @@ router.get("/painting/artist/:id", (req, res) => {
    sendResults(res, results, `No paintings found for artist id ${req.params.id}`);
 });
 
+/* Paintings made between two years (including both years) */
+router.get("/painting/year/:min/:max", (req, res) => {
+   const min = Number(req.params.min);
+   const max = Number(req.params.max);
+   const results = paintings.filter(p => p.yearOfWork >= min && p.yearOfWork <= max);
+   sendResults(res, results, `No paintings found between ${req.params.min} and ${req.params.max}`);
+});
+
+/* Paintings whose title contains the text (not case sensitive) */
+router.get("/painting/title/:text", (req, res) => {
+   const text = req.params.text.toLowerCase();
+   const results = paintings.filter(p => p.title.toLowerCase().includes(text));
+   sendResults(res, results, `No paintings found with "${req.params.text}" in the title`);
+});
+
 export default router;
