@@ -3,7 +3,7 @@
 */
 import express from "express";
 import { paintings } from "../modules/data.js";
-import { sendResults } from "../modules/helpers.js";
+import { sendResults, sameText } from "../modules/helpers.js";
 
 const router = express.Router();
 
@@ -51,6 +51,14 @@ router.get("/painting/title/:text", (req, res) => {
    const text = req.params.text.toLowerCase();
    const results = paintings.filter(p => p.title.toLowerCase().includes(text));
    sendResults(res, results, `No paintings found with "${req.params.text}" in the title`);
+});
+
+/* Paintings that have a dominant colour with this name (not case sensitive) */
+router.get("/painting/color/:name", (req, res) => {
+   const results = paintings.filter(p =>
+      p.details.annotation.dominantColors.some(color => sameText(color.name, req.params.name))
+   );
+   sendResults(res, results, `No paintings found with the colour "${req.params.name}"`);
 });
 
 export default router;
