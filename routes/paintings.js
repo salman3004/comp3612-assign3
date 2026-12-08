@@ -24,4 +24,18 @@ router.get("/painting/:id", (req, res) => {
    }
 });
 
+/* Paintings held by one gallery */
+router.get("/painting/gallery/:id", (req, res) => {
+   const id = Number(req.params.id);
+   const results = paintings.filter(p => p.gallery.galleryID === id);
+   sendResults(res, results, `No paintings found for gallery id ${req.params.id}`);
+});
+
+/* Paintings by one artist */
+router.get("/painting/artist/:id", (req, res) => {
+   const id = Number(req.params.id);
+   const results = paintings.filter(p => p.artist.artistID === id);
+   sendResults(res, results, `No paintings found for artist id ${req.params.id}`);
+});
+
 export default router;
