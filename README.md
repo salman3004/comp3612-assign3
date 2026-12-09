@@ -5,7 +5,7 @@ Created for COMP 3612 (Web Development) Assignment 3.
 
 **Author:** Salman Tajammal
 
-**Live API:** https://comp3612-assign3.onrender.com
+**Live API:** https://comp3612-assign3-y4sd.onrender.com
 
 > The API is hosted on Render's free plan, which goes to sleep after a period of inactivity.
 > The first request may take up to a minute while the server wakes up; requests after that are fast.
@@ -40,26 +40,26 @@ If a request matches no data, the API responds with status `404` and a JSON mess
 
 ## Test Links
 
-- [/api/paintings](https://comp3612-assign3.onrender.com/api/paintings)
-- [/api/painting/433](https://comp3612-assign3.onrender.com/api/painting/433)
-- [/api/painting/43374534856](https://comp3612-assign3.onrender.com/api/painting/43374534856)
-- [/api/painting/gallery/7](https://comp3612-assign3.onrender.com/api/painting/gallery/7)
-- [/api/painting/gallery/43374534856](https://comp3612-assign3.onrender.com/api/painting/gallery/43374534856)
-- [/api/painting/artist/106](https://comp3612-assign3.onrender.com/api/painting/artist/106)
-- [/api/painting/artist/43374534856](https://comp3612-assign3.onrender.com/api/painting/artist/43374534856)
-- [/api/painting/year/1850/1900](https://comp3612-assign3.onrender.com/api/painting/year/1850/1900)
-- [/api/painting/year/2200/2400](https://comp3612-assign3.onrender.com/api/painting/year/2200/2400)
-- [/api/painting/title/self](https://comp3612-assign3.onrender.com/api/painting/title/self)
-- [/api/painting/title/dfjkghdfkgh](https://comp3612-assign3.onrender.com/api/painting/title/dfjkghdfkgh)
-- [/api/painting/color/NAPA](https://comp3612-assign3.onrender.com/api/painting/color/NAPA)
-- [/api/painting/color/coffee%20bean](https://comp3612-assign3.onrender.com/api/painting/color/coffee%20bean)
-- [/api/painting/color/kcvhvxchbkcj](https://comp3612-assign3.onrender.com/api/painting/color/kcvhvxchbkcj)
-- [/api/artists](https://comp3612-assign3.onrender.com/api/artists)
-- [/api/artists/Netherlands](https://comp3612-assign3.onrender.com/api/artists/Netherlands)
-- [/api/artists/sdfjjsdf](https://comp3612-assign3.onrender.com/api/artists/sdfjjsdf)
-- [/api/galleries](https://comp3612-assign3.onrender.com/api/galleries)
-- [/api/galleries/france](https://comp3612-assign3.onrender.com/api/galleries/france)
-- [/api/galleries/kcvhvxchbkcj](https://comp3612-assign3.onrender.com/api/galleries/kcvhvxchbkcj)
+- [/api/paintings](https://comp3612-assign3-y4sd.onrender.com/api/paintings)
+- [/api/painting/433](https://comp3612-assign3-y4sd.onrender.com/api/painting/433)
+- [/api/painting/43374534856](https://comp3612-assign3-y4sd.onrender.com/api/painting/43374534856)
+- [/api/painting/gallery/7](https://comp3612-assign3-y4sd.onrender.com/api/painting/gallery/7)
+- [/api/painting/gallery/43374534856](https://comp3612-assign3-y4sd.onrender.com/api/painting/gallery/43374534856)
+- [/api/painting/artist/106](https://comp3612-assign3-y4sd.onrender.com/api/painting/artist/106)
+- [/api/painting/artist/43374534856](https://comp3612-assign3-y4sd.onrender.com/api/painting/artist/43374534856)
+- [/api/painting/year/1850/1900](https://comp3612-assign3-y4sd.onrender.com/api/painting/year/1850/1900)
+- [/api/painting/year/2200/2400](https://comp3612-assign3-y4sd.onrender.com/api/painting/year/2200/2400)
+- [/api/painting/title/self](https://comp3612-assign3-y4sd.onrender.com/api/painting/title/self)
+- [/api/painting/title/dfjkghdfkgh](https://comp3612-assign3-y4sd.onrender.com/api/painting/title/dfjkghdfkgh)
+- [/api/painting/color/NAPA](https://comp3612-assign3-y4sd.onrender.com/api/painting/color/NAPA)
+- [/api/painting/color/coffee%20bean](https://comp3612-assign3-y4sd.onrender.com/api/painting/color/coffee%20bean)
+- [/api/painting/color/kcvhvxchbkcj](https://comp3612-assign3-y4sd.onrender.com/api/painting/color/kcvhvxchbkcj)
+- [/api/artists](https://comp3612-assign3-y4sd.onrender.com/api/artists)
+- [/api/artists/Netherlands](https://comp3612-assign3-y4sd.onrender.com/api/artists/Netherlands)
+- [/api/artists/sdfjjsdf](https://comp3612-assign3-y4sd.onrender.com/api/artists/sdfjjsdf)
+- [/api/galleries](https://comp3612-assign3-y4sd.onrender.com/api/galleries)
+- [/api/galleries/france](https://comp3612-assign3-y4sd.onrender.com/api/galleries/france)
+- [/api/galleries/kcvhvxchbkcj](https://comp3612-assign3-y4sd.onrender.com/api/galleries/kcvhvxchbkcj)
 
 ## Project Structure
 
